@@ -1,10 +1,10 @@
 # Rapid BTC Call Sprint — capitulation squeeze call
 
-[![make.fun rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/rank.svg)](https://make.fun/c/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![make.fun reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/reward.svg)](https://make.fun/c/u-anii-rapid-btc-call-sprint-5befcdb8)
+[![make.fun rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+[![make.fun reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
 
 Entry for the make.fun competition **u-anii-rapid-btc-call-sprint-5befcdb8** —
-[https://make.fun/c/u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/c/u-anii-rapid-btc-call-sprint-5befcdb8)
+[https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
 (account @syukuran; deadline 2026-12-05 20:50 WIB).
 
 One line, one direction: after the drop below $46,000, the call is a fast
