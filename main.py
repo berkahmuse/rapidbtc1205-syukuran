@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Rapid BTC Call Sprint entry (@syukuran).
 
-Writes one committed BTC call (1-160 chars) to entry.txt in
-$MAKEFUN_OUTPUT_DIR, or /output when that is not set.
+One committed BTC call (1-160 chars), written to entry.txt in
+$MAKEFUN_OUTPUT_DIR, or /output when that is not set: a capitulation
+squeeze to $50,200 in 36 hours as shorts get trapped.
 """
 import os
 
