@@ -1,7 +1,8 @@
 # Rapid BTC Call Sprint — capitulation squeeze call
 
-[![make.fun rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![make.fun reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+![make.fun bounty](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)
+![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/rank.svg)
+![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/berkahmuse/rapidbtc1205-syukuran/reward.svg)
 
 Entry for the make.fun competition **u-anii-rapid-btc-call-sprint-5befcdb8** —
 [https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
